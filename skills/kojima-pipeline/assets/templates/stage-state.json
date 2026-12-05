@@ -1,0 +1,46 @@
+{
+  "project_name": "",
+  "director_alias": "Kojima",
+  "art_director_mode": "agent",
+  "engine": "",
+  "current_stage": "stage_0_proposal",
+  "stage_iteration": 1,
+  "status": "in_progress",
+  "tracks": {
+    "scenario": "active",
+    "concept_art": "active",
+    "tech_verification": "active",
+    "4d_scan": "n/a",
+    "field_research": "lightweight",
+    "cutscenes": "lightweight",
+    "performance_capture": "n/a",
+    "localization": "lightweight",
+    "voice_recording": "n/a",
+    "music_production": "active",
+    "ma_post_production": "active",
+    "external_studios": "n/a"
+  },
+  "gates": {
+    "gate_1_gameplay": { "status": "pending", "iterations": 0, "history": [] },
+    "gate_2_vertical_slice": { "status": "pending", "iterations": 0, "history": [] },
+    "gate_3_alpha": { "status": "pending", "iterations": 0, "history": [] },
+    "gate_4_beta": { "status": "pending", "iterations": 0, "history": [] },
+    "gate_5_final": {
+      "status": "pending",
+      "iterations": 0,
+      "signoffs": {
+        "director": "pending",
+        "bug_check": "pending",
+        "qa": "pending"
+      },
+      "history": []
+    }
+  },
+  "focus_tests": {
+    "focus_test_1": { "status": "pending", "report": "docs/pipeline/focus-tests/focus-test-1.md" },
+    "focus_test_2": { "status": "pending", "report": "docs/pipeline/focus-tests/focus-test-2.md" },
+    "focus_test_3": { "status": "pending", "report": "docs/pipeline/focus-tests/focus-test-3.md" }
+  },
+  "active_file_locks": {},
+  "updated_at": ""
+}
