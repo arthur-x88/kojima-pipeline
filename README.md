@@ -2,6 +2,7 @@
 
 **Turn Claude Code, Codex, Cursor, OpenCode, or Lor into a full game studio modeled on Kojima Productions' real development pipeline — with YOU as the Director (`監督` / "Kojima").**
 
+[![GitHub Stars](https://img.shields.io/github/stars/arthur-x88/kojima-pipeline?style=social)](https://github.com/arthur-x88/kojima-pipeline/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
 [![Agent Skills Spec](https://img.shields.io/badge/Agent%20Skills-agentskills.io-blue.svg)](https://agentskills.io)
 [![Works With](https://img.shields.io/badge/Works%20with-Claude%20Code%20%7C%20Codex%20%7C%20Cursor%20%7C%20Lor-111111.svg)](#installation)
@@ -10,6 +11,10 @@
 ```bash
 npx skills add arthur-x88/kojima-pipeline
 ```
+
+[![Star this repo](https://img.shields.io/github/stars/arthur-x88/kojima-pipeline?style=for-the-badge&logo=github&label=Star%20this%20repo&color=eab308&labelColor=111111)](https://github.com/arthur-x88/kojima-pipeline)
+
+> Building a game with AI? Hit **★ Star** at the top right to bookmark this skill for your next project — and help other game devs discover it.
 
 ---
 
@@ -156,6 +161,15 @@ Every stage, track, focus test, and decision diamond is faithfully adapted from 
 
 ---
 
+## Like This Skill?
+
+[![Star this repo](https://img.shields.io/github/stars/arthur-x88/kojima-pipeline?style=for-the-badge&logo=github&label=Star%20this%20repo&color=eab308&labelColor=111111)](https://github.com/arthur-x88/kojima-pipeline)
+
+If **Kojima Pipeline** helps you ship a real game instead of stalling in vibecode limbo, drop a **★ Star** on GitHub and share what you're building with [@arthur_hyper88](https://x.com/arthur_hyper88) on X.
+
+---
+
 ## License & Contact
 
 MIT — see [LICENSE](LICENSE). Built by [@arthur_hyper88](https://x.com/arthur_hyper88).
+
